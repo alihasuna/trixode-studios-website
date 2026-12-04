@@ -57,7 +57,7 @@ Connecting AI systems to existing CRM, ERP, and business tools without disruptin
 ## Products
 
 ### Morphika
-Trixode Studios' own agentic email product: secure, multi-account email where every send is gated, signed, and written to an append-only ledger. Website: https://morphika.ai
+Trixode Studios builds Morphika, a secure memory system for personal AI agents. People can keep notes privately or approve changes to shared workspace memory. Website: https://www.morphika.ai
 
 ---
 

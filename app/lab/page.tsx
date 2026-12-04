@@ -64,8 +64,8 @@ const PROJECT_GROUPS: { label: string; projects: Project[] }[] = [
             {
                 name: "Morphika",
                 status: "Product",
-                desc: "Our agentic email product. Every action is gated, signed, and written to an append-only ledger.",
-                href: "https://morphika.ai",
+                desc: "Trixode Studios builds Morphika, a secure memory system for personal AI agents. People can keep notes privately or approve changes to shared workspace memory.",
+                href: "https://www.morphika.ai",
             },
             {
                 name: "Fixr",

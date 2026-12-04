@@ -16,7 +16,7 @@ Trixode Lab is the research and engineering arm of Trixode Studios (Victoria, BC
 
 Work shown on the Lab page:
 
-- **Morphika** (https://morphika.ai): Trixode Studios' own agentic email product.
+- **Morphika** (https://www.morphika.ai): Trixode Studios builds Morphika, a secure memory system for personal AI agents. People can keep notes privately or approve changes to shared workspace memory.
 - **Intellicycle** (https://www.intellicycle.net/): Collaboration. An agentic marketplace for recycled metals; Trixode Lab helps build its agent harness and agentic features. Intellicycle is not a Trixode product.
 - **Fixr**: Collaboration on a property and asset-operations platform.
 - **Trixode OS**: the studio's in-house design system and tooling.
@@ -39,7 +39,7 @@ Lab pages:
 
 ## Products
 
-- **Morphika** (https://morphika.ai): Trixode Studios' own agentic email product.
+- **Morphika** (https://www.morphika.ai): Trixode Studios builds Morphika, a secure memory system for personal AI agents. People can keep notes privately or approve changes to shared workspace memory.
 
 ## Location
 

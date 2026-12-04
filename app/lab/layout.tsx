@@ -104,9 +104,9 @@ const labJsonLd = {
                     item: {
                         "@type": "SoftwareApplication",
                         name: "Morphika",
-                        url: "https://morphika.ai",
+                        url: "https://www.morphika.ai",
                         applicationCategory: "BusinessApplication",
-                        description: "Trixode Studios' own agentic email product.",
+                        description: "Trixode Studios builds Morphika, a secure memory system for personal AI agents. People can keep notes privately or approve changes to shared workspace memory.",
                         creator: { "@id": orgId },
                     },
                 },
