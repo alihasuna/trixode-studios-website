@@ -127,7 +127,7 @@ export default function AboutPage() {
                   We build agentic systems around measurable outcomes, clear operating boundaries, and human review for consequential actions.
                 </p>
                 <p>
-                  Based in Victoria, BC, Trixode works with teams that need reliable automation. Morphika, our first product, is secure agentic email where the human retains the consequential decision.
+                  Based in Victoria, BC, Trixode works with teams that need reliable automation. Our first product, Morphika, gives personal AI agents secure memory. A workspace member reviews proposed changes to shared notes.
                 </p>
               </div>
             </div>
