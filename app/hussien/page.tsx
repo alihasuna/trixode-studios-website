@@ -290,7 +290,7 @@ export default function HussienPage() {
                 Research discipline, applied to software.
               </h2>
               <p className="mt-6 max-w-xl text-base font-light leading-relaxed text-black/60 dark:text-white/60">
-                Through Trixode Studios, I build measurable agentic systems. Morphika is the first product: secure agentic email where a human keeps the consequential decision.
+                Through Trixode Studios, I build measurable agentic systems. Our first product is Morphika, a memory system for personal AI agents. People keep private notes and decide which changes to share with their workspace.
               </p>
               <div className="mt-9 flex flex-wrap gap-3">
                 <a

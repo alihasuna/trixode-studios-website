@@ -161,12 +161,12 @@ export default function ProjectsPage() {
                     <div className="flex items-center justify-between mb-6">
                       <h2 className="text-2xl font-medium text-black dark:text-white font-grotesk">MORPHIKA</h2>
                       <span className="bg-brand-blue/10 text-brand-blue border border-brand-blue/20 px-4 py-1 text-xs font-medium uppercase tracking-widest rounded-full">
-                        IN DEVELOPMENT
+                        PRIVATE PILOT
                       </span>
                     </div>
 
                     <p className="text-lg text-black/60 dark:text-white/60 mb-8 leading-relaxed font-light">
-                      Secure agentic email designed to help people act on their inbox while retaining the human decision for consequential actions.
+                      Morphika gives personal AI agents secure memory across sessions. People can keep private notes and review proposed changes to shared workspace memory.
                     </p>
 
                     {/* Features */}
@@ -174,10 +174,10 @@ export default function ProjectsPage() {
                       <h4 className="text-sm font-medium mb-4 text-black dark:text-white uppercase tracking-widest">Product principles</h4>
                       <ul className="space-y-3 text-black/50 dark:text-white/50">
                         {[
-                          "Human approval for consequential actions",
-                          "Security-led agentic email workflows",
-                          "Governed context and integrations",
-                          "Clear evidence before action",
+                          "Human approval for shared memory changes",
+                          "Personal and shared workspace notes",
+                          "Connections to Claude Code and Codex",
+                          "A verifiable log of agent calls",
                         ].map((feature, index) => (
                           <motion.li
                             key={feature}
@@ -197,7 +197,7 @@ export default function ProjectsPage() {
                     <div className="mb-8">
                       <h4 className="text-sm font-medium mb-4 text-black dark:text-white uppercase tracking-widest">Focus areas</h4>
                       <div className="flex flex-wrap gap-2">
-                        {["Agentic email", "Security", "Human approval", "MCP"].map((tech) => (
+                        {["Agent memory", "Security", "Human approval", "MCP"].map((tech) => (
                           <span
                             key={tech}
                             className="bg-black/5 dark:bg-white/5 text-black/70 dark:text-white/70 px-3 py-1 text-xs font-medium rounded border border-black/10 dark:border-white/10"
@@ -209,10 +209,10 @@ export default function ProjectsPage() {
                     </div>
 
                     {/* CTA Button */}
-                    <Link href="https://morphika.ai" target="_blank" rel="noopener noreferrer">
+                    <Link href="https://www.morphika.ai" target="_blank" rel="noopener noreferrer">
                       <button className="magnetic w-full py-4 border border-black/10 dark:border-white/10 text-sm uppercase tracking-widest relative overflow-hidden group hover:border-brand-blue transition-all duration-400 bg-black/[0.02] dark:bg-white/[0.02]">
                         <span className="relative z-10 flex items-center justify-center gap-2">
-                          Try Morphika <ExternalLink className="h-4 w-4" />
+                          Explore Morphika <ExternalLink className="h-4 w-4" />
                         </span>
                         <div className="absolute inset-0 bg-brand-blue scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-400 opacity-20" />
                       </button>
