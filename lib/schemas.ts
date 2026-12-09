@@ -24,9 +24,9 @@ export const professionalServiceSchema = {
   logo: new URL("/logo.png", siteUrl).toString(),
   image: new URL("/logo.png", siteUrl).toString(),
   description:
-    "A Victoria, BC research-led studio building measurable, secure agentic systems with human control at consequential decisions.",
+    "Trixode Studios builds AI agent products, including Morphika, secure shared memory for personal AI agents, and designs websites, brands and product interfaces. Based in Victoria, BC, Canada.",
+  slogan: "Same curiosity. Different directions.",
   email: "hello@trixode.com",
-  priceRange: "$$",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Victoria",
@@ -65,14 +65,15 @@ export const professionalServiceSchema = {
     },
   ],
   knowsAbout: [
-    "Artificial Intelligence",
-    "AI Agents",
-    "Machine Learning",
-    "Web Development",
-    "Search Engine Optimization",
-    "Business Process Automation",
-    "Next.js Development",
-    "React Development",
+    "AI agents",
+    "Agent memory",
+    "Model Context Protocol (MCP)",
+    "Human-in-the-loop approval",
+    "AI agent security",
+    "iOS and macOS apps",
+    "Web design",
+    "Brand identity",
+    "3D and WebGL",
   ],
   founder: {
     "@type": "Person",
@@ -101,39 +102,47 @@ export const professionalServiceSchema = {
     "https://x.com/trixodestudios",
     "https://www.instagram.com/trixodestudios.inc/",
   ],
-  hasOfferCatalog: {
-    "@type": "OfferCatalog",
-    name: "AI & Software Services",
-    itemListElement: [
-      {
-        "@type": "Offer",
-        itemOffered: {
-          "@type": "Service",
-          name: "AI-Powered Website Development",
-          description:
-            "High-performance Next.js websites with AI chatbots, lead capture, and sub-2-second load times. Starting at $4,999.",
-        },
+  department: [
+    {
+      "@type": "ResearchOrganization",
+      "@id": `${siteUrl}/lab#organization`,
+      name: "Trixode Lab",
+      url: new URL("/lab", siteUrl).toString(),
+    },
+    {
+      "@type": "Organization",
+      name: "Trixode Creative",
+      url: process.env.NEXT_PUBLIC_CREATIVE_URL || "https://creative.trixode-studios.com",
+    },
+  ],
+  makesOffer: [
+    {
+      "@type": "Offer",
+      itemOffered: {
+        "@type": "SoftwareApplication",
+        name: "Morphika",
+        url: "https://www.morphika.ai",
+        applicationCategory: "BusinessApplication",
+        description: "Secure, shared memory for personal AI agents like Claude Code, Codex and Claude Desktop.",
       },
-      {
-        "@type": "Offer",
-        itemOffered: {
-          "@type": "Service",
-          name: "AI SEO & Content",
-          description:
-            "Predictive keyword strategy, AI-generated content, and revenue-tied reporting. Starting at $999/month.",
-        },
+    },
+    {
+      "@type": "Offer",
+      itemOffered: {
+        "@type": "Service",
+        name: "Agent systems engineering",
+        description: "Agent harnesses, memory, permissions and audit for teams putting AI agents into real work.",
       },
-      {
-        "@type": "Offer",
-        itemOffered: {
-          "@type": "Service",
-          name: "AI Agent Development",
-          description:
-            "Custom autonomous AI agents that automate business workflows 24/7. Starting at $7,500.",
-        },
+    },
+    {
+      "@type": "Offer",
+      itemOffered: {
+        "@type": "Service",
+        name: "Web, brand and product interface design",
+        description: "Websites, brand identities, product interfaces, motion and interactive 3D by Trixode Creative.",
       },
-    ],
-  },
+    },
+  ],
 }
 
 /* ------------------------------------------------------------------ */

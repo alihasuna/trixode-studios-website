@@ -53,7 +53,33 @@ type Project = { name: string; status: string; desc: string; href?: string }
 
 const PROJECT_GROUPS: { label: string; projects: Project[] }[] = [
     {
-        label: "Agentic systems",
+        label: "Products",
+        projects: [
+            {
+                name: "Morphika",
+                status: "Product",
+                desc: "Secure, shared memory for personal AI agents like Claude Code, Codex and Claude Desktop. Notes stay private, or go into a shared workspace memory that changes only when a person approves.",
+                href: "https://www.morphika.ai",
+            },
+            {
+                name: "Morphika for iPhone",
+                status: "iPhone app",
+                desc: "Read what your agents remember and decide the actions they are waiting on, from your pocket. Face ID, Touch ID or your passcode approves or denies each one.",
+            },
+            {
+                name: "Trixode OS",
+                status: "In-house",
+                desc: "Our operating system for running a company with AI agents: a control plane for agent work, a shared knowledge base, and one SwiftUI app for iPhone, iPad and Mac. Consequential actions wait for a human on the phone.",
+            },
+            {
+                name: "Trixode widget for Mac",
+                status: "Mac app",
+                desc: "A menu-bar app and desktop widgets that show what the agent company is doing right now, in native macOS style.",
+            },
+        ],
+    },
+    {
+        label: "Partner work",
         projects: [
             {
                 name: "Intellicycle",
@@ -62,20 +88,9 @@ const PROJECT_GROUPS: { label: string; projects: Project[] }[] = [
                 href: "https://www.intellicycle.net/",
             },
             {
-                name: "Morphika",
-                status: "Product",
-                desc: "Trixode Studios builds Morphika, a secure memory system for personal AI agents. People can keep notes privately or approve changes to shared workspace memory.",
-                href: "https://www.morphika.ai",
-            },
-            {
                 name: "Fixr",
                 status: "Collaboration",
                 desc: "A collaboration with the Fixr team on product design and agentic workflows for property and asset operations.",
-            },
-            {
-                name: "Trixode OS",
-                status: "In-house",
-                desc: "Our own design system: one set of tokens and templates behind every deck, document, and interface we ship.",
             },
         ],
     },
