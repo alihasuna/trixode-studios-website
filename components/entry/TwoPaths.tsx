@@ -263,7 +263,7 @@ export function TwoPaths({ image, lab, creative, summary }: TwoPathsProps) {
                     Two paths. One vision.
                 </p>
                 {summary && (
-                    <p className="mx-auto mt-3 max-w-[34rem] text-balance text-[13px] font-light leading-relaxed text-[#0f172a]/85 md:text-[15px]">
+                    <p className="mx-auto mt-3 max-w-xl text-balance text-sm font-light leading-relaxed text-slate-900/85 md:text-base">
                         {summary}
                     </p>
                 )}
