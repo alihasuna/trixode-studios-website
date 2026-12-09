@@ -16,6 +16,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }> = [
     { route: '', priority: 1.0, changeFrequency: 'weekly' },
     { route: '/lab', priority: 0.9, changeFrequency: 'monthly' },
+    { route: '/lab/morphika', priority: 0.9, changeFrequency: 'monthly' },
+    { route: '/lab/apps', priority: 0.8, changeFrequency: 'monthly' },
+    { route: '/lab/trixode-os', priority: 0.8, changeFrequency: 'monthly' },
     { route: '/lab/workflow', priority: 0.7, changeFrequency: 'monthly' },
     { route: '/lab/contact', priority: 0.7, changeFrequency: 'monthly' },
     { route: '/contact', priority: 0.9, changeFrequency: 'monthly' },

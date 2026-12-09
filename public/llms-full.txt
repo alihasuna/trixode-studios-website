@@ -29,6 +29,9 @@ Research:
 Lab pages:
 
 - https://www.trixode-studios.com/lab
+- https://www.trixode-studios.com/lab/morphika (Morphika)
+- https://www.trixode-studios.com/lab/apps (iPhone and Mac apps)
+- https://www.trixode-studios.com/lab/trixode-os (Trixode OS)
 - https://www.trixode-studios.com/lab/workflow (describe an agentic workflow you want built)
 - https://www.trixode-studios.com/lab/contact
 
