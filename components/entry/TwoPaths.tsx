@@ -34,13 +34,15 @@ interface TwoPathsProps {
     image: StaticImageData
     lab: PathOption
     creative: PathOption
+    /** One plain sentence on what the studio makes, under the headline. */
+    summary?: string
 }
 
 const STORAGE_KEY = "trx-entry-path"
 export const HANDOFF_KEY = "trx-entry-transition"
 const EXIT_MS = 720
 
-export function TwoPaths({ image, lab, creative }: TwoPathsProps) {
+export function TwoPaths({ image, lab, creative, summary }: TwoPathsProps) {
     const router = useRouter()
     const reduceMotion = useReducedMotion()
     const root = useRef<HTMLDivElement>(null)
@@ -260,6 +262,11 @@ export function TwoPaths({ image, lab, creative }: TwoPathsProps) {
                 <p className="mt-4 font-grotesk text-[10px] uppercase tracking-[0.42em] text-[#0f172a]/80 md:text-[11px]">
                     Two paths. One vision.
                 </p>
+                {summary && (
+                    <p className="mx-auto mt-3 max-w-xl text-balance text-sm font-light leading-relaxed text-slate-900/85 md:text-base">
+                        {summary}
+                    </p>
+                )}
             </div>
 
             {/* Paths */}

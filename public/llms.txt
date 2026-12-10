@@ -1,71 +1,64 @@
 # Trixode Studios
 
-> A research-led studio in Victoria, BC, Canada, building measurable, secure agentic systems. One brand, two destinations: Trixode Lab (research and engineering, https://www.trixode-studios.com/lab) and Trixode Creative.
-
-## About
-
-Trixode Studios is an AI agency based in Victoria, British Columbia, Canada. We build custom AI agents, high-performance websites, and AI-powered SEO systems for businesses in Victoria, Vancouver, and across British Columbia.
-
-Founded by Hussien Ballouk, Trixode Studios combines AI engineering with applied business strategy to help companies automate workflows, capture more leads, and grow revenue using artificial intelligence.
+> Trixode Studios builds AI agent products, including Morphika, and designs the websites and interfaces people use them through. One studio in Victoria, BC, Canada, with two sides: Trixode Lab (products, research and agent engineering) and Trixode Creative (web, brand and product design).
 
 ## Trixode Lab
 
 URL: https://www.trixode-studios.com/lab
 
-Trixode Lab is the research and engineering arm of Trixode Studios (Victoria, BC). It studies the complexity and security of agentic systems and builds agent harnesses and agentic features on real products and research platforms.
+Trixode Lab builds AI agent products, researches the complexity and security of agentic systems, and builds agent harnesses for partners.
 
-Work shown on the Lab page:
+Products:
 
-- **Morphika** (https://www.morphika.ai): Trixode Studios builds Morphika, a secure memory system for personal AI agents. People can keep notes privately or approve changes to shared workspace memory.
-- **Intellicycle** (https://www.intellicycle.net/): Collaboration. An agentic marketplace for recycled metals; Trixode Lab helps build its agent harness and agentic features. Intellicycle is not a Trixode product.
-- **Fixr**: Collaboration on a property and asset-operations platform.
-- **Trixode OS**: the studio's in-house design system and tooling.
-- **gemicro**: Claude Code skills and a command-line tool for the Electron Microscopy Research Group at the University of Victoria. It is the agent layer that runs on the group's ElectroSim computing platform. Microscope sessions, simulations, processing and compute jobs are recorded in a hash-chained ledger anchored to Morphika.
-- **Physics simulations**: fusor-sim (ion dynamics in a Farnsworth fusor, https://www.trixode-studios.com/fusor-sim/fusor_sim.html) and donut-sim (tokamak magnetic confinement, https://www.trixode-studios.com/donut-sim/donut_sim.html), written in C++ with raylib and compiled to WebAssembly. Write-ups: https://www.trixode-studios.com/writing/star-in-a-jar and https://www.trixode-studios.com/writing/energy-donut
+- **Morphika** (https://www.morphika.ai): secure, shared memory for personal AI agents like Claude Code, Codex and Claude Desktop. Notes stay private, or go into a shared workspace memory that changes only when a person approves.
+- **Morphika for iPhone**: read what your agents remember and approve or deny the actions they are waiting on, with Face ID, Touch ID or a passcode.
+- **Trixode OS**: the studio's own operating system for running a company with AI agents: a control plane for agent work, a shared knowledge base, and one SwiftUI app for iPhone, iPad and Mac. Consequential actions wait for a human on the phone.
+- **Trixode widget for Mac**: a menu-bar app and desktop widgets that show live agent-company status.
+
+Partner work:
+
+- **Intellicycle** (https://www.intellicycle.net/): an agentic marketplace for recycled metals; Trixode Lab helps build its agent harness and agentic features. Intellicycle is not a Trixode product.
+- **Fixr**: collaboration on product design and agentic workflows for property and asset operations.
+
+Research:
+
+- Complexity, reachability, information flow and adversarial robustness of AI agents.
+- **gemicro**: Claude Code skills and a command-line tool for the Electron Microscopy Research Group at the University of Victoria, running on the group's ElectroSim computing platform. Sessions, simulations and compute jobs are recorded in a hash-chained ledger anchored to Morphika.
+- **Physics simulations**: fusor-sim (https://www.trixode-studios.com/fusor-sim/fusor_sim.html) and donut-sim (https://www.trixode-studios.com/donut-sim/donut_sim.html), C++ compiled to WebAssembly. Write-ups: https://www.trixode-studios.com/writing/star-in-a-jar and https://www.trixode-studios.com/writing/energy-donut
 
 Lab pages:
 
-- https://www.trixode-studios.com/lab (overview, research areas, work)
-- https://www.trixode-studios.com/lab/workflow (six-step intake to describe an agentic workflow)
-- https://www.trixode-studios.com/lab/contact (contact the Lab)
+- https://www.trixode-studios.com/lab
+- https://www.trixode-studios.com/lab/morphika (Morphika)
+- https://www.trixode-studios.com/lab/apps (iPhone and Mac apps)
+- https://www.trixode-studios.com/lab/trixode-os (Trixode OS)
+- https://www.trixode-studios.com/lab/workflow (describe an agentic workflow you want built)
+- https://www.trixode-studios.com/lab/contact
 
-## Services
+## Trixode Creative
 
-- **AI Agent Development**: Custom autonomous AI agents for business automation. Starting at $7,500.
-- **AI-Powered Web Development**: Next.js websites with AI chatbots, lead capture, and sub-2-second load times. Starting at $4,999.
-- **AI SEO & Content**: Predictive keyword strategy, AI-generated content, and revenue-tied reporting. Starting at $999/month.
-- **Business Process Automation**: End-to-end workflow automation using multi-agent AI systems.
-- **Enterprise Integration**: Connect AI systems to CRM, ERP, and existing business tools.
+URL: https://creative.trixode-studios.com
 
-## Products
-
-- **Morphika** (https://www.morphika.ai): Trixode Studios builds Morphika, a secure memory system for personal AI agents. People can keep notes privately or approve changes to shared workspace memory.
-
-## Location
-
-- Victoria, BC, Canada (headquarters)
-- Quito, Ecuador (second office)
-- Serving: Victoria, Vancouver, Greater Victoria, Vancouver Island, British Columbia, and all of Canada
+Trixode Creative designs and builds websites, brand identities, product interfaces, motion and interactive 3D. Its mascot is Bulka the corgi. Services: https://creative.trixode-studios.com/services. Work: https://creative.trixode-studios.com/work
 
 ## Leadership
 
-- Hussien Ballouk — Founder & CEO; Physics PhD candidate, University of Victoria (https://www.trixode-studios.com/hussien)
+- Hussien Ballouk, founder; Physics PhD candidate, University of Victoria (https://www.trixode-studios.com/hussien)
 
-## Key Pages
+## Location
 
-- https://www.trixode-studios.com/ (homepage)
-- https://www.trixode-studios.com/lab (Trixode Lab)
-- https://www.trixode-studios.com/about
-- https://www.trixode-studios.com/pricing
-- https://www.trixode-studios.com/projects
-- https://www.trixode-studios.com/blog
-- https://www.trixode-studios.com/contact
+Victoria, British Columbia, Canada.
+
+## Key pages
+
+- https://www.trixode-studios.com/ (entry: Lab or Creative)
+- https://www.trixode-studios.com/lab
+- https://creative.trixode-studios.com
 - https://www.trixode-studios.com/people
-- https://www.trixode-studios.com/careers
+- https://www.trixode-studios.com/writing
+- https://www.trixode-studios.com/contact
 
 ## Contact
 
 - Email: hello@trixode.com
 - Website: https://www.trixode-studios.com
-- LinkedIn: https://linkedin.com/in/trixode-studios-054154311
-- GitHub: https://github.com/trixodestudios

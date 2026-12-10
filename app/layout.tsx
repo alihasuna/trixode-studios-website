@@ -26,13 +26,13 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Trixode Studios — Secure Agentic Systems",
+    default: "Trixode Studios | AI agent products and creative studio",
     template: "%s | Trixode Studios",
   },
   description:
-    "A Victoria, BC research-led studio building measurable, secure agentic systems with accountable human decisions.",
+    "Trixode Studios builds AI agent products, including Morphika, and designs websites, brands and product interfaces. Victoria, BC.",
   keywords:
-    "AI agency Victoria BC, software company Victoria, AI agents Vancouver, web development Victoria BC, AI SEO British Columbia, AI automation Vancouver, software development Victoria, Trixode Studios, AI chatbot Victoria, business automation BC",
+    "Trixode Studios, Trixode Lab, Trixode Creative, Morphika, AI agent products, AI agent memory, MCP, AI agents Victoria BC, creative studio Victoria BC, web design Victoria BC",
   authors: [{ name: "Trixode Studios" }],
   icons: {
     icon: [
@@ -45,9 +45,9 @@ export const metadata: Metadata = {
     canonical: '/',
   },
   openGraph: {
-    title: "Trixode Studios — Secure Agentic Systems",
+    title: "Trixode Studios | AI agent products and creative studio",
     description:
-      "A research-led studio building measurable, secure agentic systems with accountable human decisions.",
+      "We build AI agent products like Morphika, and design the interfaces people use them through.",
     type: "website",
     locale: "en_CA",
     url: siteUrl,
@@ -57,15 +57,15 @@ export const metadata: Metadata = {
         url: "/og/studio.png",
         width: 1200,
         height: 630,
-        alt: "Trixode Studios, a research-led agentic software studio in Victoria, BC",
+        alt: "Trixode Studios, AI agent products and creative studio in Victoria, BC",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Trixode Studios — Secure Agentic Systems",
+    title: "Trixode Studios | AI agent products and creative studio",
     description:
-      "A research-led studio building measurable, secure agentic systems with accountable human decisions.",
+      "We build AI agent products like Morphika, and design the interfaces people use them through.",
     images: ["/og/studio.png"],
   },
   robots: {

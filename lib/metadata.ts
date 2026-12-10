@@ -15,7 +15,7 @@ export const COMPANY = {
   location: "Victoria, BC",
   region: "British Columbia, Canada",
   cities: ["Victoria", "Vancouver"],
-  tagline: "Research-led Agentic Software Studio in Victoria, BC",
+  tagline: "AI agent products and a creative studio, from Victoria, BC",
 } as const
 
 /**
@@ -43,13 +43,11 @@ export function createMetadata(options: {
   const url = new URL(path, siteUrl).toString()
 
   const baseKeywords = [
-    "AI agency Victoria BC",
-    "software company Vancouver",
-    "AI automation British Columbia",
-    "AI agents Victoria",
-    "web development Victoria BC",
-    "AI SEO Vancouver",
     "Trixode Studios",
+    "AI agent products",
+    "Morphika",
+    "AI agents Victoria BC",
+    "creative studio Victoria BC",
   ]
 
   const allKeywords = [...new Set([...keywords, ...baseKeywords])]
@@ -84,7 +82,7 @@ export function createMetadata(options: {
       images: [ogImage],
     },
     robots: noIndex
-      ? { index: false, follow: false }
+      ? { index: false, follow: true }
       : { index: true, follow: true },
   }
 }

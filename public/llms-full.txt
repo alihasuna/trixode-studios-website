@@ -1,132 +1,78 @@
-# Trixode Studios — Full Entity Description
+# Trixode Studios: full description
 
-> Victoria BC's leading AI agency building custom AI agents, high-performance websites, and AI-powered SEO for businesses across British Columbia.
+> Trixode Studios builds AI agent products, including Morphika, and designs the websites and interfaces people use them through. One studio in Victoria, BC, Canada, with two sides: Trixode Lab (products, research and agent engineering) and Trixode Creative (web, brand and product design).
 
----
+## Trixode Lab
 
-## Company Overview
+URL: https://www.trixode-studios.com/lab
 
-**Trixode Studios** (legal name: Trixode-Studios S.A.S. B.I.C.) is a full-service AI agency headquartered in Victoria, British Columbia, Canada, with a second office in Quito, Ecuador. The company specializes in building production-ready AI systems that drive measurable business results.
+Trixode Lab builds AI agent products, researches the complexity and security of agentic systems, and builds agent harnesses for partners.
 
-Founded by Hussien Ballouk, Trixode Studios was born from watching businesses struggle with AI adoption — companies missing opportunities because AI felt too complex, too risky, or too expensive. The studio bridges the gap between cutting-edge AI research and practical business applications.
+Products:
 
-The team combines expertise in artificial intelligence, machine learning, web engineering, and applied business strategy to deliver solutions that eliminate manual work, reduce costs, and accelerate growth.
+- **Morphika** (https://www.morphika.ai): secure, shared memory for personal AI agents like Claude Code, Codex and Claude Desktop. Notes stay private, or go into a shared workspace memory that changes only when a person approves.
+- **Morphika for iPhone**: read what your agents remember and approve or deny the actions they are waiting on, with Face ID, Touch ID or a passcode.
+- **Trixode OS**: the studio's own operating system for running a company with AI agents: a control plane for agent work, a shared knowledge base, and one SwiftUI app for iPhone, iPad and Mac. Consequential actions wait for a human on the phone.
+- **Trixode widget for Mac**: a menu-bar app and desktop widgets that show live agent-company status.
 
----
+Partner work:
 
-## Services in Detail
+- **Intellicycle** (https://www.intellicycle.net/): an agentic marketplace for recycled metals; Trixode Lab helps build its agent harness and agentic features. Intellicycle is not a Trixode product.
+- **Fixr**: collaboration on product design and agentic workflows for property and asset operations.
 
-### 1. AI Agent Development
+Research:
 
-Trixode Studios builds custom autonomous AI agents that handle complex business workflows without human intervention. These agents can be deployed for customer support, lead qualification, appointment booking, data processing, and internal operations.
+- Complexity, reachability, information flow and adversarial robustness of AI agents.
+- **gemicro**: Claude Code skills and a command-line tool for the Electron Microscopy Research Group at the University of Victoria, running on the group's ElectroSim computing platform. Sessions, simulations and compute jobs are recorded in a hash-chained ledger anchored to Morphika.
+- **Physics simulations**: fusor-sim (https://www.trixode-studios.com/fusor-sim/fusor_sim.html) and donut-sim (https://www.trixode-studios.com/donut-sim/donut_sim.html), C++ compiled to WebAssembly. Write-ups: https://www.trixode-studios.com/writing/star-in-a-jar and https://www.trixode-studios.com/writing/energy-donut
 
-**Offerings:**
-- **The Autopilot Agent** ($7,500): A single-purpose AI agent integrated with 1-2 business tools (CRM, email, Slack). Includes training on your business data using RAG (Retrieval-Augmented Generation) and a monitoring dashboard. Delivered in 2-3 weeks.
-- **The Autopilot System** ($20,000+): Multi-agent orchestration for end-to-end business process automation. Includes unlimited integrations, custom fine-tuning, analytics dashboard, employee training, and 90-day support. Delivered in 6-10 weeks.
+Lab pages:
 
-### 2. AI-Powered Website Development
+- https://www.trixode-studios.com/lab
+- https://www.trixode-studios.com/lab/morphika (Morphika)
+- https://www.trixode-studios.com/lab/apps (iPhone and Mac apps)
+- https://www.trixode-studios.com/lab/trixode-os (Trixode OS)
+- https://www.trixode-studios.com/lab/workflow (describe an agentic workflow you want built)
+- https://www.trixode-studios.com/lab/contact
 
-High-performance websites built with Next.js and React, engineered for speed, SEO, and conversion — with AI features built in from day one.
+## Trixode Creative
 
-**Offerings:**
-- **The Lead Engine** ($4,999): Up to 8 pages, AI chatbot for 24/7 lead capture, smart forms with CRM integration, sub-2-second load time, SEO-ready architecture. Delivered in 2-3 weeks.
-- **The Lead Engine Pro** ($9,999): Unlimited pages, WebGL/3D effects, multi-language support, e-commerce integration, A/B testing, full technical SEO audit. Delivered in 4-6 weeks.
+URL: https://creative.trixode-studios.com
 
-### 3. AI SEO & Content
-
-Predictive keyword strategy, AI-generated optimized content, and reporting tied directly to revenue.
-
-**Offerings:**
-- **Page One Engine** ($999/month): Keyword research, 4 SEO articles/month, on-page optimization, monthly reporting. 3-month minimum.
-- **Page One Domination** ($2,499/month): Everything in Page One Engine plus 10 articles/month, competitor analysis, technical SEO, weekly reports with revenue attribution. 6-month minimum.
-
-### 4. Business Process Automation
-
-Identifying manual workflows within organizations and replacing them with AI-powered systems that run continuously.
-
-### 5. Multi-Agent Orchestration
-
-Building systems where multiple AI agents work together to handle end-to-end business processes across departments.
-
-### 6. Enterprise Integration
-
-Connecting AI systems to existing CRM, ERP, and business tools without disrupting current operations.
-
----
-
-## Products
-
-### Morphika
-Trixode Studios builds Morphika, a secure memory system for personal AI agents. People can keep notes privately or approve changes to shared workspace memory. Website: https://www.morphika.ai
-
----
-
-## Technology Stack
-
-Trixode Studios builds on modern, proven technologies:
-- **Frontend**: Next.js, React 19, TypeScript, Tailwind CSS
-- **AI/ML**: Custom LLM integrations, RAG systems, multi-agent architectures
-- **Animation**: GSAP, Framer Motion, WebGL
-- **Infrastructure**: Vercel, cloud-native deployment
-- **Design**: Radix UI, shadcn/ui component library
-
----
-
-## Location & Service Area
-
-**Headquarters**: Victoria, British Columbia, Canada
-**Second Office**: Quito, Ecuador
-
-**Areas Served**:
-- Victoria, BC
-- Vancouver, BC
-- Greater Victoria Area
-- Vancouver Island
-- British Columbia
-- Canada (nationwide)
-- The Americas
-
----
+Trixode Creative designs and builds websites, brand identities, product interfaces, motion and interactive 3D. Its mascot is Bulka the corgi. Services: https://creative.trixode-studios.com/services. Work: https://creative.trixode-studios.com/work
 
 ## Leadership
 
-### Hussien Ballouk — Founder & CEO
-Background in physics and materials science research. Founded Trixode Studios to make AI accessible to businesses that need practical automation solutions.
+- Hussien Ballouk, founder; Physics PhD candidate, University of Victoria (https://www.trixode-studios.com/hussien)
 
----
+## Location
 
-## Key Differentiators
+Victoria, British Columbia, Canada.
 
-1. **Founded by scientists** — The team brings research-grade rigor from physics and materials science to every AI solution.
-2. **Sub-2-second websites** — Every website is engineered for performance-first delivery.
-3. **AI-native approach** — AI features are built into every product from day one, not bolted on after.
-4. **Results-backed guarantees** — Services include guarantees like "Page 1 ranking for 3 keywords in 90 days, or next month free."
-5. **Located in Victoria, BC** — A local agency serving British Columbia businesses with in-person availability.
+## Key pages
 
----
+- https://www.trixode-studios.com/ (entry: Lab or Creative)
+- https://www.trixode-studios.com/lab
+- https://creative.trixode-studios.com
+- https://www.trixode-studios.com/people
+- https://www.trixode-studios.com/writing
+- https://www.trixode-studios.com/contact
 
-## Frequently Asked Questions
+## Frequently asked questions
 
-**Q: What is Trixode Studios?**
-A: Trixode Studios is an AI agency based in Victoria, BC, Canada. We build custom AI agents, high-performance websites, and AI-powered SEO systems for businesses.
+**What is Trixode Studios?**
+A studio in Victoria, BC that builds AI agent products, including Morphika, and designs websites and product interfaces. Trixode Lab is the product and research side; Trixode Creative is the design side.
 
-**Q: Where is Trixode Studios located?**
-A: Our headquarters is in Victoria, British Columbia, Canada. We also have an office in Quito, Ecuador. We serve clients across Victoria, Vancouver, and all of British Columbia.
+**What is Morphika?**
+Secure, shared memory for personal AI agents like Claude Code, Codex and Claude Desktop, with an iPhone app for approving what agents want to do. Website: https://www.morphika.ai
 
-**Q: What does Trixode Studios cost?**
-A: AI-powered websites start at $4,999. AI agents start at $7,500. AI SEO services start at $999/month. Multi-agent systems start at $20,000+.
+**Can Trixode build an agent system for my team?**
+Yes. Trixode Lab builds agent harnesses, memory, permissions and audit for teams putting AI agents into real work. Start at https://www.trixode-studios.com/lab/workflow
 
-**Q: What industries does Trixode Studios serve?**
-A: We serve businesses across all industries who need AI automation, including real estate, professional services, eCommerce, healthcare, and technology companies.
-
-**Q: How quickly can Trixode Studios deliver?**
-A: Websites are delivered in 2-6 weeks. AI agents in 2-3 weeks. Multi-agent systems in 6-10 weeks. We respond to all inquiries within 24 hours.
-
----
+**Can Trixode design my website or brand?**
+Yes. Trixode Creative designs websites, brands, product interfaces and interactive 3D: https://creative.trixode-studios.com/services
 
 ## Contact
 
-- **Email**: hello@trixode.com
-- **Website**: https://www.trixode-studios.com
-- **LinkedIn**: https://linkedin.com/in/trixode-studios-054154311
-- **GitHub**: https://github.com/trixodestudios
+- Email: hello@trixode.com
+- Website: https://www.trixode-studios.com

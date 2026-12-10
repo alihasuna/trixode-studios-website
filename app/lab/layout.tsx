@@ -130,7 +130,7 @@ const labJsonLd = {
                     item: {
                         "@type": "CreativeWork",
                         name: "Trixode OS",
-                        description: "Trixode Studios' in-house design system and tooling.",
+                        description: "Trixode Studios' operating system for running a company with AI agents, with human approval on the phone for consequential actions.",
                         creator: { "@id": orgId },
                     },
                 },

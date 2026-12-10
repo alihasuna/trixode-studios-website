@@ -2,13 +2,13 @@
 // Kept out of app/lab/layout.tsx because Next.js layouts may only export
 // route-segment fields.
 
-export const LAB_TITLE = "Trixode Lab: Research and engineering for agentic systems"
+export const LAB_TITLE = "Trixode Lab: AI agent products, research and engineering"
 
 export const LAB_DESCRIPTION =
-    "Trixode Lab is the research and engineering arm of Trixode Studios in Victoria, BC. It studies the complexity and security of agentic systems and builds agent harnesses and agentic features on real products and research platforms."
+    "Trixode Lab builds AI agent products, including Morphika and its iPhone app, researches the complexity and security of agentic systems, and builds agent harnesses for partners. Part of Trixode Studios, Victoria, BC."
 
 export const LAB_SHORT_DESCRIPTION =
-    "The research and engineering arm of Trixode Studios (Victoria, BC): complexity and security of agentic systems, agent harnesses and agentic features."
+    "AI agent products (Morphika, iPhone and Mac apps), agent security research and agent engineering, from Trixode Studios in Victoria, BC."
 
 // A child segment's `openGraph` replaces the parent's entirely, so every Lab
 // layout re-declares this image.

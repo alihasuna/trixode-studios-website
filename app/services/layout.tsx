@@ -2,6 +2,8 @@ import type { Metadata } from "next"
 import { createMetadata } from "@/lib/metadata"
 
 export const metadata: Metadata = createMetadata({
+  // Retired agency-era page: kept reachable, kept out of search.
+  noIndex: true,
   title: "AI Services — Web Development, AI SEO & AI Agents",
   description:
     "Explore Trixode Studios' AI services: custom AI agents, AI-powered websites, and AI SEO. Serving businesses in Victoria, Vancouver, and across British Columbia.",
